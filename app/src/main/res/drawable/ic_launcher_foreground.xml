@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple placeholder icon: a keyboard outline with an ink drop. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,44h48a4,4 0 0 1 4,4v24a4,4 0 0 1 -4,4h-48a4,4 0 0 1 -4,-4v-24a4,4 0 0 1 4,-4z" />
+    <path
+        android:fillColor="#6C4DF6"
+        android:pathData="M33,50h6v6h-6z M42,50h6v6h-6z M51,50h6v6h-6z M60,50h6v6h-6z M69,50h6v6h-6z M33,59h6v6h-6z M42,59h6v6h-6z M51,59h6v6h-6z M60,59h6v6h-6z M69,59h6v6h-6z M40,68h28v4h-28z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24c0,0 -7,8 -7,12.5a7,7 0 0 0 14,0c0,-4.5 -7,-12.5 -7,-12.5z" />
+</vector>
