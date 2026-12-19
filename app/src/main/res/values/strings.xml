@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Inkly</string>
+    <string name="ime_name">Inkly Keyboard</string>
+    <string name="subtype_ru">Russian</string>
+    <string name="subtype_en">English</string>
+
+    <string name="setup_title">Set up the keyboard</string>
+    <string name="setup_step_enable">1. Enable Inkly</string>
+    <string name="setup_step_select">2. Switch to Inkly</string>
+    <string name="setup_done">Inkly is enabled and selected. You are all set!</string>
+    <string name="setup_enabled_not_selected">Inkly is enabled. Now pick it as the current keyboard.</string>
+    <string name="setup_not_enabled">Turn on Inkly in the system keyboard settings, then select it.</string>
+    <string name="try_it_here">Try it here</string>
+
+    <string name="stats_title">Your typing</string>
+    <string name="period_today">Today</string>
+    <string name="period_week">7 days</string>
+    <string name="period_all">All time</string>
+    <string name="stat_wpm">Avg speed, WPM</string>
+    <string name="stat_best_wpm">Best WPM</string>
+    <string name="stat_cpm">Chars per minute</string>
+    <string name="stat_chars">Characters</string>
+    <string name="stat_words">Words</string>
+    <string name="stat_backspaces">Backspaces</string>
+    <string name="stat_error_rate">Correction rate</string>
+    <string name="stat_active_time">Active typing</string>
+    <string name="stat_sessions">Sessions</string>
+    <string name="chart_title">Characters per day, last 7 days</string>
+    <string name="top_words_title">Most used words (all time)</string>
+    <string name="no_data">No data yet. Type something with Inkly and come back.</string>
+
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_text">Statistics are stored only on this device. Inkly has no internet access, never records password fields or incognito input, and is excluded from backups.</string>
+    <string name="collect_stats">Collect typing statistics</string>
+    <string name="delete_data">Delete all statistics</string>
+    <string name="delete_confirm_title">Delete all statistics?</string>
+    <string name="delete_confirm_text">All sessions and word counts will be removed. This cannot be undone.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="deleted">Statistics deleted</string>
+</resources>

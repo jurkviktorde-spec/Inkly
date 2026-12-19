@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_name">Клавиатура Inkly</string>
+    <string name="subtype_ru">Русский</string>
+    <string name="subtype_en">Английский</string>
+
+    <string name="setup_title">Настройка клавиатуры</string>
+    <string name="setup_step_enable">1. Включить Inkly</string>
+    <string name="setup_step_select">2. Выбрать Inkly</string>
+    <string name="setup_done">Inkly включена и выбрана. Всё готово!</string>
+    <string name="setup_enabled_not_selected">Inkly включена. Теперь выберите её как текущую клавиатуру.</string>
+    <string name="setup_not_enabled">Включите Inkly в системных настройках клавиатур, затем выберите её.</string>
+    <string name="try_it_here">Попробуйте здесь</string>
+
+    <string name="stats_title">Ваша статистика</string>
+    <string name="period_today">Сегодня</string>
+    <string name="period_week">7 дней</string>
+    <string name="period_all">Всё время</string>
+    <string name="stat_wpm">Средняя скорость, слов/мин</string>
+    <string name="stat_best_wpm">Рекорд, слов/мин</string>
+    <string name="stat_cpm">Знаков в минуту</string>
+    <string name="stat_chars">Символов</string>
+    <string name="stat_words">Слов</string>
+    <string name="stat_backspaces">Нажатий Backspace</string>
+    <string name="stat_error_rate">Доля исправлений</string>
+    <string name="stat_active_time">Время набора</string>
+    <string name="stat_sessions">Сессий</string>
+    <string name="chart_title">Символов в день, последние 7 дней</string>
+    <string name="top_words_title">Самые частые слова (за всё время)</string>
+    <string name="no_data">Пока нет данных. Наберите что-нибудь на Inkly и возвращайтесь.</string>
+
+    <string name="privacy_title">Приватность</string>
+    <string name="privacy_text">Статистика хранится только на этом устройстве. У Inkly нет доступа в интернет, она никогда не записывает поля паролей и режим инкогнито и исключена из резервных копий.</string>
+    <string name="collect_stats">Собирать статистику набора</string>
+    <string name="delete_data">Удалить всю статистику</string>
+    <string name="delete_confirm_title">Удалить всю статистику?</string>
+    <string name="delete_confirm_text">Все сессии и счётчики слов будут удалены. Это нельзя отменить.</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="deleted">Статистика удалена</string>
+</resources>
